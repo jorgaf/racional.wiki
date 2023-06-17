@@ -1,1 +1,1 @@
-Welcome to the racional wiki!
+Esta proyecto, es académico y trata sobre la fases del desarrollo de una aplicación.
